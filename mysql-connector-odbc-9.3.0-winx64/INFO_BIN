@@ -1,0 +1,10 @@
+MySQL Connector/ODBC Build Information
+
+build-date           :  2025-03-14
+os-info              :  Windows-10.0.20348
+build-type           :  Debug
+compiler             :  MSVC 19.43.34808.0
+mysql-version        :  9.3.0
+libmysql-linkage     :  Static
+odbc-manager         :  Windows DM
+
